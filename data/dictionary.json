@@ -15174,5 +15174,117 @@
     "Russian": "заряжать",
     "rutag": "техника",
     "engtag": "electronics"
+  },
+  {
+    "Korean": "택배",
+    "English": "delivery (parcel), courier service",
+    "Russian": "курьерская посылка",
+    "rutag": "повседневное",
+    "engtag": "daily"
+  },
+  {
+    "Korean": "외할머니",
+    "English": "maternal grandmother",
+    "Russian": "бабушка по матери",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "며느리",
+    "English": "daughter-in-law (son's wife)",
+    "Russian": "невестка",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "사위",
+    "English": "son-in-law (daughter's husband)",
+    "Russian": "зять",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "약혼",
+    "English": "engagement",
+    "Russian": "помолвка",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "이혼",
+    "English": "divorce",
+    "Russian": "развод",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "연애",
+    "English": "romantic relationship, dating",
+    "Russian": "любовные отношения",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "고백하다",
+    "English": "to confess one's feelings",
+    "Russian": "признаваться в чувствах",
+    "rutag": "речь",
+    "engtag": "speech"
+  },
+  {
+    "Korean": "소개팅",
+    "English": "blind date",
+    "Russian": "свидание вслепую",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "첫사랑",
+    "English": "first love",
+    "Russian": "первая любовь",
+    "rutag": "эмоции",
+    "engtag": "emotion"
+  },
+  {
+    "Korean": "동료",
+    "English": "colleague, coworker",
+    "Russian": "коллега",
+    "rutag": "человек",
+    "engtag": "person"
+  },
+  {
+    "Korean": "화해하다",
+    "English": "to reconcile, to make up",
+    "Russian": "мириться",
+    "rutag": "семья",
+    "engtag": "family"
+  },
+  {
+    "Korean": "의지하다",
+    "English": "to rely on, to lean on, to depend on",
+    "Russian": "полагаться, опираться",
+    "rutag": "мышление",
+    "engtag": "thinking"
+  },
+  {
+    "Korean": "배려하다",
+    "English": "to show consideration, to care for",
+    "Russian": "проявлять внимание, заботу",
+    "rutag": "характер",
+    "engtag": "personality"
+  },
+  {
+    "Korean": "존경하다",
+    "English": "to respect, to admire",
+    "Russian": "уважать, почитать",
+    "rutag": "эмоции",
+    "engtag": "emotion"
+  },
+  {
+    "Korean": "돌보다",
+    "English": "to take care of, to look after",
+    "Russian": "присматривать, ухаживать",
+    "rutag": "повседневное",
+    "engtag": "daily"
   }
 ]
