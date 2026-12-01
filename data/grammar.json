@@ -1023,15 +1023,15 @@
     "level": 3
   },
   {
-    "ru_title": "Причинный (이)니까",
-    "en_title": "Causal (이)니까",
-    "ru_explanation": "Выражает причину с оттенком объяснения или аргументации ('потому что', 'так как'). Более разговорный и аргументированный, чем 기 때문에 и 아/어서. Для существительных: (이)니까. Для глаголов: (으)니까 (после согласной — 으니까, после гласной — 니까). В разговорной речи часто используется как объяснение своего выбора или действия. В прошедшем времени: 았/었/였으니까. В будущем: (으)ㄹ 거니까.",
-    "en_explanation": "Expresses reason with a nuance of explanation or argument ('because', 'since'). More colloquial and argumentative than 기 때문에 and 아/어서. For nouns: (이)니까. For verbs: (으)니까 (after consonants — 으니까, after vowels — 니까). Often used in colloquial speech as an explanation of one's choice or action. Past tense: 았/었/였으니까. Future: (으)ㄹ 거니까.",
-    "ru_example": "피곤하니까 일찍 잘게요. — Так как устал, лягу спать пораньше. / 비가 오니까 우산을 가져가세요. — Так как идёт дождь, возьмите зонт. / 학생이니까 공부해야 돼요. — Так как я студент, должен учиться. / 늦었으니까 빨리 가요. — Так как уже поздно, идём быстрее.",
-    "en_example": "피곤하니까 일찍 잘게요. — Since I'm tired, I'll go to bed early. / 비가 오니까 우산을 가져가세요. — Since it's raining, take an umbrella. / 학생이니까 공부해야 돼요. — Since I'm a student, I have to study. / 늦었으니까 빨리 가요. — Since it's late, let's go quickly.",
+    "ru_title": "Причинный оборот (으)니까",
+    "en_title": "Causal construction (으)니까 (because, since)",
+    "ru_explanation": "Выражает причину или основание действия ('так как', 'поскольку', 'вот почему'). 니까 после гласной, 으니까 после согласной. Подчеркивает, что говорящий объясняет свой выбор, решение или действие — часто с оттенком обоснования перед собеседником. В отличие от 아/어서 (нейтральная последовательность 'потому что'), (으)니까 подчеркивает субъективную причину и часто предшествует просьбам, советам, предложениям и повелениям. В прошедшем времени: 았/었/였으니까 (так как сделал). В будущем: (으)ㄹ 거니까 (так как собираюсь сделать). Для существительных и связки 이다 используется отдельная форма (이)니까 (см. отдельную карточку). В разговорной речи часто сокращается до 니까/으니까 без изменения значения. Часто встречается в конструкциях типа '알겠으니까' (раз понял, то...), '미안하니까' (раз извиняюсь, то...) для обоснования следующего действия.",
+    "en_explanation": "Expresses a reason or basis for an action ('because', 'since', 'that's why'). 니까 after vowels, 으니까 after consonants. Emphasizes that the speaker is explaining their choice, decision, or action — often with a nuance of justification toward the listener. Unlike 아/어서 (neutral sequence 'because'), (으)니까 emphasizes a subjective reason and often precedes requests, advice, suggestions, and commands. Past tense: 았/었/였으니까 (since I did). Future: (으)ㄹ 거니까 (since I will do). For nouns and the copula 이다, the separate form (이)니까 is used (see separate entry). Often shortened to 니까/으니까 in colloquial speech without changing the meaning. Frequently appears in constructions like '알겠으니까' (since I understand, then...), '미안하니까' (since I apologize, then...) to justify the following action.",
+    "ru_example": "피곤하니까 일찍 잘게요. — Так как я устал, лягу спать пораньше. / 비가 오니까 우산을 가져가세요. — Так как идёт дождь, возьмите зонт. / 늦었으니까 빨리 가요. — Так как мы опоздали, идём быстрее. / 내일 시험이 있으니까 오늘은 집에서 공부하려고 해요. — Так как завтра экзамен, сегодня собираюсь учиться дома. / 값이 비싸니까 다른 것을 찾아보세요. — Так как цена высокая, поищите что-то другое.",
+    "en_example": "피곤하니까 일찍 잘게요. — Because I'm tired, I'll go to bed early. / 비가 오니까 우산을 가져가세요. — Since it's raining, take an umbrella. / 늦었으니까 빨리 가요. — Since we're late, let's go quickly. / 내일 시험이 있으니까 오늘은 집에서 공부하려고 해요. — Since I have an exam tomorrow, I plan to study at home today. / 값이 비싸니까 다른 것을 찾아보세요. — Since the price is high, look for something else.",
     "engtag": "cause",
     "rutag": "причина",
-    "level": 3
+    "level": 2
   },
   {
     "ru_title": "Прерывание/смена действия 다가",
@@ -1406,5 +1406,16 @@
   "engtag": "supposition",
   "rutag": "предположение",
   "level": 3
+},
+{
+  "ru_title": "Гипотетическое условие -(느)ㄴ다면",
+  "en_title": "Hypothetical condition -(느)ㄴ다면 (if, supposing that)",
+  "ru_explanation": "Выражает гипотетическое условие — предположение о ситуации, которая маловероятна, ещё не наступила или противоречит действительности ('если бы оказалось, что...', 'в случае если...', 'допустим, что...'). Более книжная и рассуждающая конструкция, чем обычное (으)면: она не просто задаёт условие, а предлагает мысленный эксперимент — говорящий рассматривает ситуацию как гипотезу и развивает её следствие. Присоединение: для глаголов действия в настоящем/будущем — -는다면 (가다→간다면, 먹다→먹는다면); для прилагательных и состояний — (으)ㄴ다면 (크다→크다면, 작다→작다면, 있다→있다면); для связки 이다 — (이)라면 (학생→학생이라면). Для реального противоречащего прошлому условия ('если бы тогда...') используется -았/었(더)라면: 았/었다면 — нейтрально, 았/었더라면 — с сильным оттенком сожаления о несбывшемся. В разговорной речи почти всегда заменяется на (으)면 или -았/었으면: -(느)ㄴ다면 звучит рассуждающе, часто встречается в письменной речи, эссе, рассуждениях, публицистике. Не путать с -다면 (без ㄴ) — вежливая форма вопроса к себе ('куда бы мне пойти?' 어디에 가다면?), которая оформляется иначе и имеет другое значение. В главной части часто используются бы/бы следствия: 좋겠다, 좋을 텐데, 모르겠다, 할 것이다.",
+  "en_explanation": "Expresses a hypothetical condition — a supposition about a situation that is unlikely, hasn't happened yet, or contradicts reality ('if it turned out that...', 'in the event that...', 'supposing that...'). A more literary and deliberative construction than plain (으)면: it doesn't just set a condition, but proposes a thought experiment — the speaker treats the situation as a hypothesis and develops its consequence. Attachment: for action verbs in present/future — -는다면 (가다→간다면, 먹다→먹는다면); for adjectives and stative verbs — (으)ㄴ다면 (크다→크다면, 작다→작다면, 있다→있다면); for the copula 이다 — (이)라면 (학생→학생이라면). For a counterfactual past condition ('if back then...') use -았/었(더)라면: 았/었다면 — neutral, 았/었더라면 — with a strong nuance of regret about what didn't happen. In colloquial speech it is almost always replaced by (으)면 or -았/었으면: -(느)ㄴ다면 sounds deliberative and is common in written language, essays, reasoning, and journalism. Not to be confused with -다면 (without ㄴ) — a polite question form to oneself ('where should I go?' 어디에 가다면?), which is formed differently and has a different meaning. The main clause often uses 'would' forms: 좋겠다, 좋을 텐데, 모르겠다, 할 것이다.",
+  "ru_example": "내가 너라면 그렇게 하지 않을 거야. — На твоём месте я бы так не поступил. / 만약 내일 비가 온다면 여행을 취소할 거예요. — Если завтра пойдёт дождь (допустим, что пойдёт), поездку отменим. / 시간이 더 있다면 이 일을 끝낼 수 있을 텐데. — Будь больше времени, можно было бы закончить это дело. / 그때 조금만 더 노력했다면 시험에 합격했을 거예요. — Если бы тогда я постарался чуть больше, сдал бы экзамен (сожаление). / 세상에 돈이 없다면 어떻게 될까요? — Каким был бы мир без денег?",
+  "en_example": "내가 너라면 그렇게 하지 않을 거야. — If I were you, I wouldn't do that. / 만약 내일 비가 온다면 여행을 취소할 거예요. — If it rains tomorrow (supposing it does), we'll cancel the trip. / 시간이 더 있다면 이 일을 끝낼 수 있을 텐데. — If I had more time, I could finish this work. / 그때 조금만 더 노력했다면 시험에 합격했을 거예요. — If only I had tried a little harder back then, I would have passed the exam (regret). / 세상에 돈이 없다면 어떻게 될까요? — What would the world be like without money?",
+  "engtag": "condition",
+  "rutag": "условие",
+  "level": 4
 }
 ]
