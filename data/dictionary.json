@@ -15279,5 +15279,131 @@
     "Russian": "присматривать, ухаживать",
     "rutag": "повседневное",
     "engtag": "daily"
+  },
+  {
+    "Korean": "여행객",
+    "English": "tourist, traveler",
+    "Russian": "турист, путешественник",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "일정표",
+    "English": "travel itinerary, schedule",
+    "Russian": "программа, расписание поездки",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "예약하다",
+    "English": "to book, to reserve",
+    "Russian": "бронировать",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "환불",
+    "English": "refund",
+    "Russian": "возврат денег",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "숙박",
+    "English": "accommodation, lodging",
+    "Russian": "проживание, ночлег",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "체크인",
+    "English": "check-in",
+    "Russian": "заселение",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "체크아웃",
+    "English": "check-out",
+    "Russian": "выселение",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "민박",
+    "English": "private lodging, guesthouse",
+    "Russian": "частная гостиница",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "비자",
+    "English": "visa",
+    "Russian": "виза",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "출국하다",
+    "English": "to depart from a country",
+    "Russian": "выезжать из страны",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "입국하다",
+    "English": "to enter a country",
+    "Russian": "въезжать в страну",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "탑승하다",
+    "English": "to board",
+    "Russian": "садиться на борт",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "수하물",
+    "English": "luggage, baggage",
+    "Russian": "багаж",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "짐을 싸다",
+    "English": "to pack one's bags",
+    "Russian": "собирать вещи",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "환전하다",
+    "English": "to exchange currency",
+    "Russian": "менять валюту",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "면세점",
+    "English": "duty-free shop",
+    "Russian": "дьюти-фри",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "기념품",
+    "English": "souvenir",
+    "Russian": "сувенир",
+    "rutag": "путешествия",
+    "engtag": "travel"
+  },
+  {
+    "Korean": "일출",
+    "English": "sunrise",
+    "Russian": "восход",
+    "rutag": "путешествия",
+    "engtag": "travel"
   }
 ]
