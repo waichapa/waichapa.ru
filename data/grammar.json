@@ -1417,5 +1417,16 @@
   "engtag": "condition",
   "rutag": "условие",
   "level": 4
+},
+{
+  "ru_title": "Конструкция 에 대해 / 에 대한 (о, насчёт, относительно)",
+  "en_title": "Expressions 에 대해 / 에 대한 (about, regarding, concerning)",
+  "ru_explanation": "Используется для обозначения темы, о которой говорят, думают, спрашивают, читают или пишут. 에 대해(서) присоединяется к существительному и используется перед глаголом: означает 'о чём-то', 'насчёт чего-то', 'относительно чего-то'. 에 대한 используется перед существительным и выполняет функцию определения: 'относящийся к чему-то', 'о чём-то'. Структура: существительное + 에 대해(서) + глагол; существительное + 에 대한 + существительное. Частица 서 в 에 대해서 необязательна и часто опускается. Конструкция не изменяется в зависимости от наличия 받침. Может сочетаться с частицами: 에 대해서는 (что касается...), 에 대해서도 (также об...), 에 대해서만 (только о...).",
+  "en_explanation": "Used to indicate the topic or subject that someone talks, thinks, asks, reads, or writes about. 에 대해(서) attaches to a noun and is used before a verb, meaning 'about', 'regarding', or 'concerning'. 에 대한 is used before another noun as a modifier, meaning 'about' or 'related to'. Structure: noun + 에 대해(서) + verb; noun + 에 대한 + noun. The 서 in 에 대해서 is optional and is often omitted. The construction does not change depending on whether the noun has a final consonant (받침). It can combine with other particles: 에 대해서는 (as for/about), 에 대해서도 (also about), 에 대해서만 (only about).",
+  "ru_example": "한국 역사에 대해 공부해요. — Я изучаю историю Кореи. / 그 문제에 대해서 이야기했어요. — Мы поговорили об этой проблеме. / 한국 문화에 대한 책을 읽어요. — Я читаю книгу о корейской культуре. / 사랑에 대한 영화를 좋아해요. — Я люблю фильмы о любви.",
+  "en_example": "한국 역사에 대해 공부해요. — I study Korean history. / 그 문제에 대해서 이야기했어요. — We talked about that problem. / 한국 문화에 대한 책을 읽어요. — I read a book about Korean culture. / 사랑에 대한 영화를 좋아해요. — I like movies about love.",
+  "engtag": "particle",
+  "rutag": "частица",
+  "level": 2
 }
 ]
