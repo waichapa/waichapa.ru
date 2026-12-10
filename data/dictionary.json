@@ -15405,5 +15405,75 @@
     "Russian": "восход",
     "rutag": "путешествия",
     "engtag": "travel"
+  },
+  {
+    "Korean": "구청",
+    "English": "district office",
+    "Russian": "районная администрация",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "주민센터",
+    "English": "community service center",
+    "Russian": "центр обслуживания жителей",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "소방서",
+    "English": "fire station",
+    "Russian": "пожарная часть",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "공연장",
+    "English": "performance venue",
+    "Russian": "концертный зал",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "편의점",
+    "English": "convenience store",
+    "Russian": "магазин у дома",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "세탁소",
+    "English": "laundromat, dry cleaner",
+    "Russian": "химчистка",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "광장",
+    "English": "square, plaza",
+    "Russian": "площадь",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "사거리",
+    "English": "intersection, crossroads",
+    "Russian": "перекрёсток",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "안내소",
+    "English": "information desk, information center",
+    "Russian": "справочная",
+    "rutag": "заведения",
+    "engtag": "venues"
+  },
+  {
+    "Korean": "주민등록증",
+    "English": "resident registration card",
+    "Russian": "удостоверение личности (Корея)",
+    "rutag": "понятия",
+    "engtag": "concepts"
   }
 ]
