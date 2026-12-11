@@ -1428,5 +1428,16 @@
   "engtag": "particle",
   "rutag": "частица",
   "level": 2
+},
+{
+  "ru_title": "Опасение -(으)ㄹ까 봐",
+  "en_title": "Expression of worry or fear -(으)ㄹ까 봐",
+  "ru_explanation": "Выражает опасение, беспокойство или страх, что что-то может произойти ('боюсь, что...', 'переживаю, что...', 'на случай, если...'). Присоединяется к основе глагола или прилагательного: -ㄹ까 봐 после основы, оканчивающейся на гласную или ㄹ; -을까 봐 после основы, оканчивающейся на согласную (кроме ㄹ). Структура: основа глагола/прилагательного + (으)ㄹ까 봐 + основное действие или состояние. Часто используется с глаголами 걱정하다 (беспокоиться), 무섭다 (бояться), 조심하다 (быть осторожным). Может обозначать причину, по которой человек предпринимает какие-либо меры предосторожности. Важно: конструкция обычно описывает опасение относительно возможного события, а не утверждает, что оно действительно произошло.",
+  "en_explanation": "Expresses worry, concern, or fear that something might happen ('I'm afraid that...', 'I'm worried that...', 'just in case...'). Attaches to verb or adjective stems: -ㄹ까 봐 after a stem ending in a vowel or ㄹ; -을까 봐 after a stem ending in a consonant other than ㄹ. Structure: verb/adjective stem + (으)ㄹ까 봐 + main action or state. Often used with 걱정하다 (to worry), 무섭다 (to be afraid), and 조심하다 (to be careful). It can explain why someone takes precautions. Important: the construction usually expresses concern about a possible event rather than stating that it actually happened.",
+  "ru_example": "비가 올까 봐 우산을 가져왔어요. — Я взял зонт, потому что боялся, что пойдёт дождь. / 시험에 떨어질까 봐 걱정돼요. — Я переживаю, что провалю экзамен. / 늦을까 봐 택시를 탔어요. — Я взял такси, потому что боялся опоздать. / 아이가 깰까 봐 조용히 말했어요. — Я говорил тихо, потому что боялся разбудить ребёнка. / 감기에 걸릴까 봐 따뜻하게 입었어요. — Я тепло оделся, чтобы не простудиться.",
+  "en_example": "비가 올까 봐 우산을 가져왔어요. — I brought an umbrella because I was afraid it might rain. / 시험에 떨어질까 봐 걱정돼요. — I'm worried that I might fail the exam. / 늦을까 봐 택시를 탔어요. — I took a taxi because I was afraid I might be late. / 아이가 깰까 봐 조용히 말했어요. — I spoke quietly because I was afraid of waking the child. / 감기에 걸릴까 봐 따뜻하게 입었어요. — I dressed warmly because I was afraid of catching a cold.",
+  "engtag": "modality",
+  "rutag": "модальность",
+  "level": 3
 }
 ]
