@@ -1439,5 +1439,16 @@
   "engtag": "modality",
   "rutag": "модальность",
   "level": 3
+},
+{
+  "ru_title": "Повторяющееся действие в прошлом или настоящем -곤 하다",
+  "en_title": "Habitual or Repeated Actions -곤 하다",
+  "ru_explanation": "Выражает повторяющееся или привычное действие: «обычно», «бывает», «бывало», «имел привычку». Происходит от конструкции -고는 하다. Присоединяется непосредственно к основе глагола без учёта наличия 받침: 가다 → 가곤 하다, 먹다 → 먹곤 하다, 하다 → 하곤 하다. Используется только с глаголами действия, не присоединяется к прилагательным. В настоящем времени -곤 해요 описывает привычку или повторяющееся действие. В прошедшем времени -곤 했어요 означает, что действие регулярно повторялось раньше, но сейчас может уже не происходить. Не используется для однократных событий. Отличия: -(으)ㄴ/는 편이다 выражает общую склонность или характеристику человека («обычно склонен»); -(으)ㄹ 때마다 означает «каждый раз, когда»; -곤 하다 подчёркивает повторяемость действия без значения «каждый раз». Не следует путать с -고 있다, которое обозначает действие в процессе.",
+  "en_explanation": "Expresses a repeated or habitual action: 'usually', 'often', 'used to', or 'would regularly'. It is derived from -고는 하다. Attach it directly to the verb stem, regardless of whether it ends in a final consonant (받침): 가다 → 가곤 하다, 먹다 → 먹곤 하다, 하다 → 하곤 하다. It is used only with action verbs, not adjectives. The present form -곤 해요 describes a current habit or repeated action. The past form -곤 했어요 describes an action that used to happen regularly in the past, but may no longer happen now. It is not used for one-time events. Difference: -(으)ㄴ/는 편이다 expresses a general tendency or characteristic ('tend to'); -(으)ㄹ 때마다 means 'every time'; -곤 하다 emphasizes repetition without necessarily meaning 'every single time'. Do not confuse it with -고 있다, which describes an action in progress.",
+  "ru_example": "주말에는 공원에서 산책하곤 해요. — По выходным я обычно гуляю в парке. / 어릴 때 할머니 댁에 가곤 했어요. — В детстве я бывало ездил к бабушке. / 피곤하면 커피를 마시곤 해요. — Когда устаю, как правило, пью кофе.",
+  "en_example": "주말에는 공원에서 산책하곤 해요. — I usually take walks in the park on weekends. / 어릴 때 할머니 댁에 가곤 했어요. — When I was young, I used to visit my grandmother's house. / 피곤하면 커피를 마시곤 해요. — When I get tired, I usually drink coffee.",
+  "engtag": "tense_aspect",
+  "rutag": "время и аспект",
+  "level": 3
 }
 ]
