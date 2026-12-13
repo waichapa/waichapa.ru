@@ -15482,5 +15482,82 @@
   "Russian": "поцелуй",
   "rutag": "чувства",
   "engtag": "emotion"
+  },
+  {
+    "Korean": "검색하다",
+    "English": "to search",
+    "Russian": "искать (в интернете)",
+    "rutag": "мышление",
+    "engtag": "thinking"
+  },
+  {
+    "Korean": "비밀번호",
+    "English": "password",
+    "Russian": "пароль",
+    "rutag": "понятия",
+    "engtag": "concepts"
+  },
+  {
+    "Korean": "로그인",
+    "English": "login",
+    "Russian": "вход в систему",
+    "rutag": "техника",
+    "engtag": "electronics"
+  },
+  {
+    "Korean": "계정",
+    "English": "account",
+    "Russian": "аккаунт",
+    "rutag": "понятия",
+    "engtag": "concepts"
+  },
+  {
+    "Korean": "다운로드",
+    "English": "download",
+    "Russian": "загрузка",
+    "rutag": "техника",
+    "engtag": "electronics"
+  },
+  {
+    "Korean": "동영상",
+    "English": "video",
+    "Russian": "видео",
+    "rutag": "медиа",
+    "engtag": "media"
+  },
+  {
+    "Korean": "댓글",
+    "English": "comment",
+    "Russian": "комментарий",
+    "rutag": "общение",
+    "engtag": "communication"
+  },
+  {
+    "Korean": "구독하다",
+    "English": "to subscribe",
+    "Russian": "подписываться",
+    "rutag": "медиа",
+    "engtag": "media"
+  },
+  {
+    "Korean": "화면",
+    "English": "screen",
+    "Russian": "экран",
+    "rutag": "техника",
+    "engtag": "electronics"
+  },
+  {
+    "Korean": "캠핑",
+    "English": "camping",
+    "Russian": "кемпинг",
+    "rutag": "отдых",
+    "engtag": "leisure"
+  },
+  {
+    "Korean": "수집하다",
+    "English": "to collect",
+    "Russian": "коллекционировать",
+    "rutag": "обращение",
+    "engtag": "handling"
   }
 ]
