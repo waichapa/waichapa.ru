@@ -15559,5 +15559,19 @@
     "Russian": "коллекционировать",
     "rutag": "обращение",
     "engtag": "handling"
+  },
+    {
+    "Korean": "차이",
+    "English": "difference",
+    "Russian": "разница, различие",
+    "rutag": "понятия",
+    "engtag": "concepts"
+  },
+  {
+    "Korean": "검색",
+    "English": "search",
+    "Russian": "поиск",
+    "rutag": "мышление",
+    "engtag": "thinking"
   }
 ]
