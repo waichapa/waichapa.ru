@@ -15594,5 +15594,159 @@
     "Russian": "средства, денежные ресурсы, капитал",
     "rutag": "деньги",
     "engtag": "money"
+  },
+  {
+    "Korean": "기후",
+    "English": "climate",
+    "Russian": "климат",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "습하다",
+    "English": "to be humid",
+    "Russian": "влажный",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "건조하다",
+    "English": "to be dry",
+    "Russian": "сухой",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "쌀쌀하다",
+    "English": "to be chilly",
+    "Russian": "прохладно, зябко",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "무덥다",
+    "English": "to be hot and humid",
+    "Russian": "душно и жарко",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "폭우",
+    "English": "heavy rain, downpour",
+    "Russian": "ливень",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "폭설",
+    "English": "heavy snowfall",
+    "Russian": "сильный снегопад",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "번개",
+    "English": "lightning",
+    "Russian": "молния",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "천둥",
+    "English": "thunder",
+    "Russian": "гром",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "황사",
+    "English": "yellow dust",
+    "Russian": "жёлтая пыль",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "미세먼지",
+    "English": "fine dust, particulate matter",
+    "Russian": "мелкая пыль (PM)",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "무지개",
+    "English": "rainbow",
+    "Russian": "радуга",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "홍수",
+    "English": "flood",
+    "Russian": "наводнение",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "가뭄",
+    "English": "drought",
+    "Russian": "засуха",
+    "rutag": "погода",
+    "engtag": "weather"
+  },
+  {
+    "Korean": "지진",
+    "English": "earthquake",
+    "Russian": "землетрясение",
+    "rutag": "природа",
+    "engtag": "nature"
+  },
+  {
+    "Korean": "재활용",
+    "English": "recycling",
+    "Russian": "переработка",
+    "rutag": "природа",
+    "engtag": "nature"
+  },
+  {
+    "Korean": "에너지",
+    "English": "energy",
+    "Russian": "энергия",
+    "rutag": "природа",
+    "engtag": "nature"
+  },
+  {
+    "Korean": "지구",
+    "English": "Earth, planet Earth",
+    "Russian": "Земля (планета)",
+    "rutag": "природа",
+    "engtag": "nature"
+  },
+  {
+    "Korean": "계곡",
+    "English": "valley, gorge",
+    "Russian": "долина, ущелье",
+    "rutag": "природа",
+    "engtag": "nature"
+  },
+  {
+    "Korean": "폭포",
+    "English": "waterfall",
+    "Russian": "водопад",
+    "rutag": "природа",
+    "engtag": "nature"
+  },
+  {
+    "Korean": "사막",
+    "English": "desert",
+    "Russian": "пустыня",
+    "rutag": "природа",
+    "engtag": "nature"
+  },
+  {
+    "Korean": "단풍",
+    "English": "autumn foliage",
+    "Russian": "осенние красные листья",
+    "rutag": "природа",
+    "engtag": "nature"
   }
 ]
