@@ -15580,5 +15580,19 @@
   "Russian": "смерть",
   "rutag": "жизнь",
   "engtag": "life"
+  },
+  {
+    "Korean": "처치",
+    "English": "treatment, medical care",
+    "Russian": "лечение, оказание медицинской помощи",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "자금",
+    "English": "funds, capital",
+    "Russian": "средства, денежные ресурсы, капитал",
+    "rutag": "деньги",
+    "engtag": "money"
   }
 ]
