@@ -1450,5 +1450,16 @@
   "engtag": "tense_aspect",
   "rutag": "время и аспект",
   "level": 3
+},
+{
+  "ru_title": "Предположение на основе наблюдений -(으)ㄴ가/나 보다",
+  "en_title": "Guessing or Making an Inference -(으)ㄴ가/나 보다",
+  "ru_explanation": "Грамматика -(으)ㄴ가 보다 / -나 보다 выражает предположение или догадку, основанную на увиденных признаках, услышанной информации или ситуации. Переводится как «кажется, что…», «похоже, что…», «наверное…». Присоединение зависит от части речи и времени: к прилагательным в настоящем времени добавляется -(으)ㄴ가 보다: 예쁘다 → 예쁜가 보다, 작다 → 작은가 보다. К глаголам в настоящем времени добавляется -나 보다: 먹다 → 먹나 보다, 오다 → 오나 보다. К глаголам в прошедшем времени используется -았/었나 보다: 갔다 → 갔나 보다, 먹었다 → 먹었나 보다. С существительными используется -인가 보다 после согласной и -인가 보다 после гласной: 학생인가 보다. В разговорной речи также встречается сокращённая форма -나 봐요 / -(으)ㄴ가 봐요. Не следует путать с -(으)ㄹ 것 같다: -나 보다 обычно передаёт вывод, сделанный на основании каких-либо признаков или наблюдений, тогда как -(으)ㄹ 것 같다 может выражать более общее предположение или мнение.",
+  "en_explanation": "Expresses a guess or inference based on visible signs, heard information, or a situation. It can be translated as 'it seems that...', 'it looks like...', or 'probably'. The form depends on the part of speech and tense: with present-tense adjectives, use -(으)ㄴ가 보다: 예쁘다 → 예쁜가 보다, 작다 → 작은가 보다. With present-tense action verbs, use -나 보다: 먹다 → 먹나 보다, 오다 → 오나 보다. With past-tense verbs, use -았/었나 보다: 갔다 → 갔나 보다, 먹었다 → 먹었나 보다. With nouns, use -인가 보다: 학생인가 보다. In conversation, the shortened forms -나 봐요 and -(으)ㄴ가 봐요 are also common. Do not confuse this grammar with -(으)ㄹ 것 같다: -나 보다 generally conveys an inference based on some evidence or observation, while -(으)ㄹ 것 같다 can express a more general guess or opinion.",
+  "ru_example": "밖에 비가 오나 봐요. — Кажется, на улице идёт дождь. / 사람들이 우산을 쓰고 있어요. 비가 오나 봐요. — Люди идут с зонтами. Похоже, идёт дождь. / 이 음식이 맛있는가 봐요. 사람들이 많이 먹어요. — Наверное, эта еда вкусная. Люди много её едят. / 민수 씨는 집에 갔나 봐요. 전화해도 안 받아요. — Похоже, Минсу ушёл домой. Он не отвечает на звонки.",
+  "en_example": "밖에 비가 오나 봐요. — It looks like it's raining outside. / 사람들이 우산을 쓰고 있어요. 비가 오나 봐요. — People are carrying umbrellas. It seems to be raining. / 이 음식이 맛있는가 봐요. 사람들이 많이 먹어요. — This food must be delicious. A lot of people are eating it. / 민수 씨는 집에 갔나 봐요. 전화해도 안 받아요. — It seems Minsu went home. He isn't answering the phone.",
+  "engtag": "modality",
+  "rutag": "модальность",
+  "level": 3
 }
 ]
