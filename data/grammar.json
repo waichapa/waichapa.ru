@@ -1461,5 +1461,16 @@
   "engtag": "modality",
   "rutag": "модальность",
   "level": 3
+},
+{
+  "ru_title": "Действие с сохранением прежнего состояния -(으)ㄴ 채(로)",
+  "en_title": "Doing Something While Maintaining a State -(으)ㄴ 채(로)",
+  "ru_explanation": "Конструкция -(으)ㄴ 채(로) показывает, что одно действие происходит при сохранении прежнего состояния. Переводится как «не снимая», «не выключив», «стоя», «в таком состоянии». Присоединяется только к глаголам. Если основа оканчивается на гласную, добавляется -ㄴ 채: 켜다 → 켠 채, 서다 → 선 채. Если основа оканчивается на согласную, добавляется -은 채: 신다 → 신은 채, 앉다 → 앉은 채. В основах на ㄹ согласная ㄹ выпадает: 열다 → 연 채. Форма всегда имеет вид прошедшего причастия -(으)ㄴ, даже если всё предложение относится к настоящему времени. После конструкции обычно указывается другое действие, которое совершается при сохранении исходного состояния. Частица 로 необязательна: -(으)ㄴ 채 и -(으)ㄴ 채로 имеют одинаковое основное значение. Отличия: -(으)면서 обозначает два действия, происходящие одновременно; -아/어 놓고 подчёркивает, что действие было выполнено заранее и оставлено в определённом состоянии; -(으)ㄴ 채로 указывает, что другое действие совершается, пока сохраняется это состояние. Типичные ошибки: использовать -는 채 вместо -(으)ㄴ 채, присоединять конструкцию к прилагательным или путать её с -(으)면서.",
+  "en_explanation": "The construction -(으)ㄴ 채(로) indicates that an action takes place while a previous state is maintained. It can be translated as 'without taking off', 'without turning off', 'while standing', or 'in that state'. It is used only with verbs. If the verb stem ends in a vowel, add -ㄴ 채: 켜다 → 켠 채, 서다 → 선 채. If it ends in a consonant, add -은 채: 신다 → 신은 채, 앉다 → 앉은 채. With stems ending in ㄹ, ㄹ is dropped: 열다 → 연 채. The form always uses the past attributive ending -(으)ㄴ, even when the overall sentence refers to the present. The following clause usually describes a different action performed while the original state is maintained. 로 is optional: -(으)ㄴ 채 and -(으)ㄴ 채로 have essentially the same meaning. Differences: -(으)면서 describes two actions happening simultaneously; -아/어 놓고 emphasizes doing something in advance and leaving it in that state; -(으)ㄴ 채로 describes doing something else while maintaining that state. Common mistakes include using -는 채 instead of -(으)ㄴ 채, attaching the construction to adjectives, or confusing it with -(으)면서.",
+  "ru_example": "신발을 신은 채로 들어가지 마세요. — Не входите в обуви. / 불을 켠 채 잠들었어요. — Я уснул, не выключив свет. / 선 채로 이야기했어요. — Мы разговаривали стоя.",
+  "en_example": "신발을 신은 채로 들어가지 마세요. — Don't enter with your shoes on. / 불을 켠 채 잠들었어요. — I fell asleep with the light on. / 선 채로 이야기했어요. — We talked while standing.",
+  "engtag": "tense_aspect",
+  "rutag": "время и аспект",
+  "level": 3
 }
 ]
