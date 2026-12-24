@@ -15755,5 +15755,75 @@
   "Russian": "снеговик",
   "rutag": "природа",
   "engtag": "nature"
+  },
+  {
+    "Korean": "증상",
+    "English": "symptom",
+    "Russian": "симптом",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "통증",
+    "English": "pain",
+    "Russian": "боль",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "어지럽다",
+    "English": "to feel dizzy",
+    "Russian": "кружится голова",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "메스껍다",
+    "English": "to feel nauseous",
+    "Russian": "тошнит",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "토하다",
+    "English": "to vomit, to throw up",
+    "Russian": "рвать, тошнить",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "목감기",
+    "English": "sore throat, throat cold",
+    "Russian": "простуда горла",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "염증",
+    "English": "inflammation",
+    "Russian": "воспаление",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "알레르기",
+    "English": "allergy",
+    "Russian": "аллергия",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "멍",
+    "English": "bruise",
+    "Russian": "синяк",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "접질리다",
+    "English": "to sprain, to twist",
+    "Russian": "подвернуть (ногу)",
+    "rutag": "здоровье",
+    "engtag": "health"
   }
 ]
