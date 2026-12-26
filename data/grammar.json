@@ -1472,5 +1472,16 @@
   "engtag": "tense_aspect",
   "rutag": "время и аспект",
   "level": 3
+},
+{
+  "ru_title": "Сделать и оставить / сделать заранее -아/어 놓다, -아/어 두다",
+  "en_title": "Doing Something in Advance and Leaving It That Way -아/어 놓다, -아/어 두다",
+  "ru_explanation": "Конструкции -아/어 놓다 и -아/어 두다 обозначают действие, которое уже выполнено, а его результат сохраняется. Часто переводятся как «сделать заранее», «приготовить на будущее», «сделать и оставить». -아/어 놓다 подчёркивает сохранение получившегося состояния, а -아/어 두다 — подготовку или сохранение чего-либо про запас, на будущее. Присоединяются по общему правилу -아/어: после основы с ㅏ или ㅗ используется -아, после остальных гласных — -어, 하다 превращается в 해. Например: 열다 → 열어 놓다, 켜다 → 켜 놓다, 하다 → 해 놓다, 쓰다 → 써 놓다. Конструкции употребляются преимущественно с переходными глаголами, то есть с глаголами, имеющими объект действия. Время выражается на 놓다 или 두다: 열어 놓았어요. Часто используется форма -아/어 놓고 со значением «сделав и оставив…, затем…». Отличия: -아/어 있다 обозначает сохраняющееся состояние, обычно возникшее в результате действия с непереходным глаголом (например, 열려 있다 — «быть открытым»); -아/어 놓다 подчёркивает, что кто-то намеренно выполнил действие и оставил результат. -(으)ㄴ 채로 означает, что другое действие совершается без изменения уже существующего состояния. Типичные ошибки: использовать конструкции с непереходными глаголами, например 앉아 놓다, путать -아/어 놓다 с -아/어 있다 и забывать о сокращённых формах 켜 놓다, 써 놓다.",
+  "en_explanation": "The constructions -아/어 놓다 and -아/어 두다 describe an action that has been completed and whose result is maintained. They often mean 'do something in advance', 'prepare for later', or 'do something and leave it that way'. -아/어 놓다 emphasizes maintaining the resulting state, while -아/어 두다 emphasizes preparation or keeping something for future use. They are formed according to the regular -아/어 conjugation rules: use -아 after stems with the vowels ㅏ or ㅗ, -어 after other vowels, and change 하다 to 해. For example: 열다 → 열어 놓다, 켜다 → 켜 놓다, 하다 → 해 놓다, 쓰다 → 써 놓다. These constructions are used mainly with transitive verbs, which have an object. Tense is marked on 놓다 or 두다: 열어 놓았어요. The form -아/어 놓고 is also common and means 'having done something and left it that way, then…'. Differences: -아/어 있다 describes a resulting state, usually with an intransitive verb (e.g. 열려 있다 — 'to be open'); -아/어 놓다 emphasizes that someone deliberately performed an action and left the result in place. -(으)ㄴ 채로 means performing another action without changing an existing state. Common mistakes include using these constructions with intransitive verbs, such as 앉아 놓다, confusing -아/어 놓다 with -아/어 있다, and forgetting contracted forms such as 켜 놓다 and 써 놓다.",
+  "ru_example": "음식을 미리 만들어 놓았어요. — Я заранее приготовил еду. / 불을 켜 놓고 잠이 들었어요. — Я уснул, оставив свет включённым. / 중요한 내용은 메모해 두세요. — Запишите важную информацию на будущее.",
+  "en_example": "음식을 미리 만들어 놓았어요. — I prepared the food in advance. / 불을 켜 놓고 잠이 들었어요. — I fell asleep with the light left on. / 중요한 내용은 메모해 두세요. — Make a note of the important information for later.",
+  "engtag": "tense_aspect",
+  "rutag": "время и аспект",
+  "level": 3
 }
 ]
