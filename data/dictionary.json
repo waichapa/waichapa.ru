@@ -15825,5 +15825,75 @@
     "Russian": "подвернуть (ногу)",
     "rutag": "здоровье",
     "engtag": "health"
+  },
+  {
+    "Korean": "부러지다",
+    "English": "to break, to be broken",
+    "Russian": "ломаться, быть сломанным",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "붓다",
+    "English": "to swell",
+    "Russian": "опухать",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "진찰",
+    "English": "medical examination",
+    "Russian": "осмотр врача",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "진료",
+    "English": "medical consultation, treatment",
+    "Russian": "приём, лечение",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "접수하다",
+    "English": "to register, to check in",
+    "Russian": "записываться на приём",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "링거",
+    "English": "IV drip, intravenous infusion",
+    "Russian": "капельница",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "퇴원하다",
+    "English": "to be discharged from hospital",
+    "Russian": "выписываться",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "회복하다",
+    "English": "to recover",
+    "Russian": "выздоравливать",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "연고",
+    "English": "ointment",
+    "Russian": "мазь",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "반창고",
+    "English": "adhesive bandage, plaster",
+    "Russian": "пластырь",
+    "rutag": "здоровье",
+    "engtag": "health"
   }
 ]
