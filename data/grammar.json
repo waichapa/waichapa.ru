@@ -1483,5 +1483,16 @@
   "engtag": "tense_aspect",
   "rutag": "время и аспект",
   "level": 3
+},
+{
+  "ru_title": "Необходимость и отсутствие необходимости -(으)ㄹ 필요가 있다/없다",
+  "en_title": "Necessity and Lack of Necessity -(으)ㄹ 필요가 있다/없다",
+  "ru_explanation": "Конструкция -(으)ㄹ 필요가 있다/없다 выражает необходимость или отсутствие необходимости выполнить действие. Переводится как «нужно», «есть необходимость», «не нужно», «нет необходимости», «незачем». Присоединяется к основе глагола: после основы на гласную используется -ㄹ 필요가 있다/없다 (가다 → 갈 필요가 없다), после основы на согласную — -을 필요가 있다/없다 (먹다 → 먹을 필요가 없다). С существительными используется отдельная конструкция N이/가 필요하다: например, 시간이 필요해요 — «нужно время». Форма часто встречается в отрицании и подчёркивает, что действие необязательно или в нём нет практической необходимости. Частица 는 в сочетании 필요는 없다 может дополнительно выделять отсутствие необходимости: 지금 당장 갈 필요는 없어요. Отличие от -아/어야 하다: эта конструкция выражает обязанность или требование («должен»), тогда как -(으)ㄹ 필요가 있다 указывает на рациональную необходимость и обычно звучит мягче. Типичные ошибки: пропуск окончания -(으)ㄹ перед 필요가 없다 и смешение значения необходимости с обязанностью, выражаемой -아/어야 하다.",
+  "en_explanation": "The construction -(으)ㄹ 필요가 있다/없다 expresses the necessity or lack of necessity of doing something. It can be translated as 'there is a need to', 'need to', 'there is no need to', or 'don't have to'. Attach it to a verb stem: use -ㄹ 필요가 있다/없다 after a vowel-ending stem (가다 → 갈 필요가 없다), and -을 필요가 있다/없다 after a consonant-ending stem (먹다 → 먹을 필요가 없다). With nouns, use the separate construction N이/가 필요하다, for example 시간이 필요해요 — 'time is needed'. The construction is often used in the negative to emphasize that an action is unnecessary or has no practical need. The particle 는 in 필요는 없다 can further emphasize the lack of necessity: 지금 당장 갈 필요는 없어요. Difference from -아/어야 하다: -아/어야 하다 expresses an obligation or requirement ('must'), whereas -(으)ㄹ 필요가 있다 expresses a rational necessity and generally sounds softer. Common mistakes include omitting -(으)ㄹ before 필요가 없다 and confusing necessity with the obligation expressed by -아/어야 하다.",
+  "ru_example": "걱정할 필요가 없어요. — Не нужно волноваться. / 이 서류는 내일까지 낼 필요가 있어요. — Эти документы необходимо сдать до завтра. / 지금 당장 갈 필요는 없어요. — Прямо сейчас идти не нужно.",
+  "en_example": "걱정할 필요가 없어요. — There is no need to worry. / 이 서류는 내일까지 낼 필요가 있어요. — These documents need to be submitted by tomorrow. / 지금 당장 갈 필요는 없어요. — There is no need to go right now.",
+  "engtag": "modality",
+  "rutag": "модальность",
+  "level": 3
 }
 ]
