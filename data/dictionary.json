@@ -15902,5 +15902,54 @@
     "Russian": "пластырь",
     "rutag": "здоровье",
     "engtag": "health"
+  },
+  {
+    "Korean": "체온",
+    "English": "body temperature",
+    "Russian": "температура тела",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "혈압",
+    "English": "blood pressure",
+    "Russian": "кровяное давление",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "건강검진",
+    "English": "health checkup, medical examination",
+    "Russian": "медосмотр",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "예방 주사",
+    "English": "vaccination, preventive injection",
+    "Russian": "прививка",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "불면증",
+    "English": "insomnia",
+    "Russian": "бессонница",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "체력",
+    "English": "physical strength, stamina",
+    "Russian": "выносливость, физическая сила",
+    "rutag": "здоровье",
+    "engtag": "health"
+  },
+  {
+    "Korean": "면역력",
+    "English": "immunity, immune strength",
+    "Russian": "иммунитет",
+    "rutag": "здоровье",
+    "engtag": "health"
   }
 ]
